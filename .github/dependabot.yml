@@ -1,0 +1,8 @@
+# Dependabot: GitHub Actions khud update hote rahen (har Monday, hafte me ek dafa).
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
