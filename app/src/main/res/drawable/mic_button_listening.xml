@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jarvis HUD: MIC sunte hue — gold border (web: .listening). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:startColor="@color/mic_grad_top"
+        android:endColor="@color/mic_grad_bottom"
+        android:angle="135" />
+    <stroke android:width="3dp" android:color="@color/gold" />
+</shape>
