@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.murad.kingm'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.murad.kingm"
+        minSdk 24
+        targetSdk 34
+        // Groovy trap se bacho: Elvis `?:` ko argument ke ANDAR rakho.
+        versionCode((project.findProperty("ciVersionCode") ?: "1") as int)
+        versionName((project.findProperty("ciVersionName") ?: "1.0") as String)
+    }
+
+    buildTypes {
+        release {
+            // DEBUG keystore se sign (Android SDK runner par khud banata hai).
+            // Ye PRODUCTION signing NAHI hai — Play Store ke liye asli
+            // keystore chahiye. Debug APK install ke liye theek hai.
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    lint {
+        abortOnError = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}
