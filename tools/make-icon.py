@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""KING M launcher icons from murad's photo-avatar (NOT the mascot).
+"""KING M launcher icons from murad's ORIGINAL photo (NOT the cartoon avatar, NOT the mascot).
 
-Source: icon-source/murad-avatar.webp (1424x1456, 3D cartoon avatar).
+Source: icon-source/murad-photo.jpg (660x675, asal photo — murad ka hukam 7 Dec 09:19).
   -> icon-source/app-icon.png (1024x1024 square crop, head + shoulders)
   -> res/mipmap-*/ic_launcher.png + ic_launcher_round.png
   -> res/mipmap-*/ic_launcher_foreground.png (adaptive, face inside safe zone)
@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SRC = os.path.join(ROOT, "icon-source", "murad-avatar.webp")
+SRC = os.path.join(ROOT, "icon-source", "murad-photo.jpg")
 RES = os.path.join(ROOT, "app", "src", "main", "res")
 
 DENS = {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}
@@ -78,7 +78,7 @@ def main():
             os.path.join(RES, f"mipmap-{dens}", "ic_launcher_round.png")
         ).convert("RGBA").getpixel((0, 0))
         assert corner[3] == 0, f"{dens} round icon ka kona transparent nahi: {corner}"
-    print("OK: saare icons ban gaye (murad photo-avatar, mascot nahi).")
+    print("OK: saare icons ban gaye (murad ASAL photo, cartoon nahi, mascot nahi).")
     print("Foreground: face 80% canvas par, safe zone ke andar.")
 
 
