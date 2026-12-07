@@ -8,7 +8,7 @@
     android:orientation="vertical"
     android:background="@color/bg_dark">
 
-    <!-- Header: avatar (murad photo) + KING M — JARVIS + status -->
+    <!-- Header: avatar (KING M robot mascot — murad ka hukam 7 Dec 09:23 "Ye UI ha") + KING M — JARVIS + status -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -20,7 +20,7 @@
             android:id="@+id/ivAvatar"
             android:layout_width="40dp"
             android:layout_height="40dp"
-            android:src="@mipmap/ic_launcher_round"
+            android:src="@drawable/mascot_avatar"
             android:background="@drawable/avatar_border"
             android:padding="2dp"
             android:contentDescription="KING M" />
