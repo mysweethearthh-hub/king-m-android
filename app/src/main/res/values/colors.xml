@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- KING M dark theme: gehra background, cyan + gold. -->
+    <color name="ic_launcher_background">#05080F</color>
+    <color name="bg_dark">#05080F</color>
+    <color name="panel_dark">#0B1424</color>
+    <color name="panel_dark2">#0E1A2E</color>
+    <color name="line_blue">#1E3A5C</color>
+    <color name="cyan">#35D3FF</color>
+    <color name="gold">#F5C542</color>
+    <color name="text_main">#EAF6FF</color>
+    <color name="text_muted">#93A9C4</color>
+    <color name="green">#5FE3A1</color>
+    <color name="red">#FF7A7A</color>
+    <!-- Jarvis HUD: chat bubbles + composer (jarvis.html se). -->
+    <color name="bubble_user">#173C61</color>
+    <color name="bubble_jarvis">#16273D</color>
+    <color name="input_bg">#07101F</color>
+    <color name="btn_primary">#0F7FC4</color>
+    <color name="btn_secondary">#1A2B40</color>
+    <color name="mic_grad_top">#1D5F86</color>
+    <color name="mic_grad_bottom">#0A2438</color>
+</resources>
